@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Billit",
+    "slug": "billit",
+    "scheme": "billit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1D9E75",
+      "resizeMode": "contain",
+      "image": "./assets/splash.png"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.billit.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Billit uses the camera to scan restaurant receipts.",
+        "NSPhotoLibraryUsageDescription": "Billit can import receipt photos from your library."
+      }
+    },
+    "android": {
+      "package": "com.billit.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1D9E75"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Billit to scan your receipt."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Billit to read receipt photos."
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "f668ee9e-ea5a-4c2b-84cf-ddff7bd11020"
+      }
+    }
+  }
+}
